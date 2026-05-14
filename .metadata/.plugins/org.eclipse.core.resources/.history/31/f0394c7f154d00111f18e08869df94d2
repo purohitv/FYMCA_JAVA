@@ -1,0 +1,51 @@
+package tcp;
+
+import java.io.*;
+import java.net.*;
+import java.util.Scanner;
+
+public class EchoClient {
+    public static void main(String[] args) {
+        String hostName = "localhost"; // "localhost" means "this computer"
+        int portNumber = 5000;         // Must match the server's port
+
+        System.out.println("Starting the Echo Client...");
+
+        try (
+            // 1. Connect to the server
+            Socket echoSocket = new Socket(hostName, portNumber);
+            
+            // 2. Setup input/output streams to talk to the server
+            PrintWriter out = new PrintWriter(echoSocket.getOutputStream(), true);
+            BufferedReader in = new BufferedReader(new InputStreamReader(echoSocket.getInputStream()));
+            
+            // 3. Setup scanner to read from the user's keyboard
+            Scanner scanner = new Scanner(System.in);
+        ) {
+            System.out.println("Connected to the server! Type a message and press Enter (Type 'bye' to quit).");
+            System.out.print("> ");
+
+            // 4. Read continuously from the keyboard
+            while (scanner.hasNextLine()) {
+                String userInput = scanner.nextLine();
+                
+                // 5. Send message to the server
+                out.println(userInput);
+                
+                // 6. Read the server's echo response and print it
+                String serverResponse = in.readLine();
+                System.out.println(serverResponse);
+                
+                if (userInput.equalsIgnoreCase("bye")) {
+                    break;
+                }
+                System.out.print("> ");
+            }
+        } catch (UnknownHostException e) {
+            System.err.println("Don't know about host " + hostName);
+        } catch (IOException e) {
+            System.err.println("Couldn't get I/O for the connection to " + hostName);
+            System.err.println("Make sure the Server is running first!");
+        }
+    }
+}

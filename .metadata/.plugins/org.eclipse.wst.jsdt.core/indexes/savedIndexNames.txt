@@ -1,0 +1,5 @@
+INDEX VERSION 1.4+/home/student/eclipse/jee-2026-03/eclipse/readme/eclipse_prop/.metadata/.plugins/org.eclipse.wst.jsdt.core/indexes
+2794306953.index
+2349020508.index
+805106836.index
+3193750728.index

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GET and POST Demo</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .form-box { border: 1px solid #ccc; padding: 20px; margin-bottom: 20px; width: 300px; }
+    </style>
+</head>
+<body>
+
+    <h2>Java Servlet GET vs POST Demonstration</h2>
+
+    <!-- GET Method Form -->
+    <div class="form-box">
+        <h3>Test GET Method</h3>
+        <form action="DemoServlet" method="GET">
+            <label>Enter Name:</label><br>
+            <input type="text" name="userName" required><br><br>
+            <input type="submit" value="Submit via GET">
+        </form>
+    </div>
+
+    <!-- POST Method Form -->
+    <div class="form-box">
+        <h3>Test POST Method</h3>
+        <form action="DemoServlet" method="POST">
+            <label>Enter Email:</label><br>
+            <input type="email" name="userEmail" required><br><br>
+            <input type="submit" value="Submit via POST">
+        </form>
+    </div>
+
+</body>
+</html>

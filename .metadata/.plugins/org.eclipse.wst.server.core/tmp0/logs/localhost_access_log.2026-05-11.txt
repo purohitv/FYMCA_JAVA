@@ -1,0 +1,14 @@
+127.0.0.1 - - [11/May/2026:15:06:31 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [11/May/2026:15:06:32 +0530] "GET /UserRegistrationApp/register.jsp HTTP/1.1" 200 1686
+0:0:0:0:0:0:0:1 - - [11/May/2026:15:06:32 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [11/May/2026:15:07:45 +0530] "POST /UserRegistrationApp/RegisterServlet HTTP/1.1" 200 221
+0:0:0:0:0:0:0:1 - - [11/May/2026:15:07:47 +0530] "GET /UserRegistrationApp/register.jsp HTTP/1.1" 200 1686
+127.0.0.1 - - [11/May/2026:15:08:04 +0530] "GET / HTTP/1.1" 404 752
+127.0.0.1 - - [11/May/2026:15:08:30 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [11/May/2026:15:08:31 +0530] "GET /ServletDemoApp/index.html HTTP/1.1" 200 1004
+0:0:0:0:0:0:0:1 - - [11/May/2026:15:08:38 +0530] "GET /ServletDemoApp/DemoServlet?userName=Vikram HTTP/1.1" 200 273
+0:0:0:0:0:0:0:1 - - [11/May/2026:15:08:57 +0530] "POST /ServletDemoApp/DemoServlet HTTP/1.1" 200 313
+0:0:0:0:0:0:0:1 - - [11/May/2026:15:09:54 +0530] "GET /UserRegistrationApp/register.jsp HTTP/1.1" 200 1686
+0:0:0:0:0:0:0:1 - - [11/May/2026:15:09:54 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [11/May/2026:15:10:26 +0530] "GET /UserRegistrationApp/register.jsp HTTP/1.1" 200 1686
+0:0:0:0:0:0:0:1 - - [11/May/2026:15:10:26 +0530] "GET /favicon.ico HTTP/1.1" 404 763

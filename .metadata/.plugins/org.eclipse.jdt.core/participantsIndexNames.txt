@@ -1,0 +1,3 @@
+INDEX VERSION 1.134
+/home/student/eclipse/jee-2026-03/eclipse/readme/eclipse_prop/.metadata/.plugins/org.eclipse.jst.jsp.core/jspsearch/2794306953.index
+/UserRegistrationApp/src/main/java
